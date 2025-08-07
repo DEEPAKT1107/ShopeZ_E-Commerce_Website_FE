@@ -1,0 +1,56 @@
+.success-page-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #f5f7fa, #9cb3d7);
+  padding: 20px;
+}
+
+.success-content {
+  text-align: center;
+  background-color: #fff;
+  padding: 40px 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  width: 100%;
+}
+
+.success-animation {
+  height: 250px;
+}
+
+.success-title {
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+.success-message,
+.success-order-id,
+.success-thanks {
+  font-size: 16px;
+  color: #444;
+  margin: 8px 0;
+}
+
+.brand-name {
+  font-weight: bold;
+  color: #1e88e5;
+}
+
+.success-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 25px;
+  background-color: #1e88e5;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.success-btn:hover {
+  background-color: #1565c0;
+}

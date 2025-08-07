@@ -1,0 +1,50 @@
+.customer-page-container {
+  font-family: 'Outfit', sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #9cb3d7);
+  min-height: 100vh;
+  transition: 0.4s;
+  padding-bottom: 40px;
+}
+
+.customer-container {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr); /* 7 cards per row */
+  gap: 40px;
+  padding: 30px;
+}
+
+
+.product-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.product-card img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.product-card h3 {
+  font-size: 18px;
+  margin: 10px 0 5px;
+  color: #333;
+}
+
+.product-card p {
+  font-size: 16px;
+  color: #4caf50;
+  font-weight: bold;
+  margin-bottom: 4px;
+}

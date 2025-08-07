@@ -1,0 +1,137 @@
+.admin-page-container {
+  font-family: 'Outfit', sans-serif;
+  background: linear-gradient(135deg, #f5f7fa, #9cb3d7);
+  min-height: 100vh;
+  transition: 0.4s;
+  padding-bottom: 40px;
+}
+
+.admin-container {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr); /* Adjust number as needed */
+  gap: 40px;
+  padding: 30px;
+}
+
+.admin-product-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+}
+
+.admin-product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.admin-product-img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.admin-product-title {
+  font-size: 18px;
+  margin: 10px 0 5px;
+  color: #333;
+}
+
+.admin-product-price {
+  font-size: 16px;
+  color: #4caf50;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+.modal-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+  padding: 30px;
+  border: solid 2px #e9eaec;
+  border-radius: 12px;
+}
+
+.modal-content {
+  background: white;
+  border-radius: 16px;
+  padding: 30px;
+  width: 550px; /* Increase width */
+  max-height: 90vh; /* Optional: increase max height */
+  overflow-y: auto;
+  text-align: center;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+.modal-image {
+  width: 100%;
+  max-height: 200px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+.modal-price {
+  font-size: 22px;
+  color: #4caf50;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+.modal-desc {
+  font-size: 15px;
+  color: #555;
+  margin: 10px 0 20px;
+}
+.modal-btn.update{
+  width: 100%;
+  padding: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 5px 0;
+  border-radius: 12px;
+  border: none;
+  background-color: #6366f1;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.modal-btn.delete {
+  width: 100%;
+  padding: 10px;
+  font-size: 18px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin: 10px 0;
+  border-radius: 12px;
+  border: none;
+  background-color: #fa5c5c; /* Red color for delete */
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.modal-btn.update:hover {
+  background-color: #4f46e5;
+}
+.modal-btn.delete:hover {
+  background-color: #fc3737;
+}
